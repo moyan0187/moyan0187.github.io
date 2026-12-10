@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Moyan | Personal Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        main {
+            max-width: 960px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: white;
+            padding: 28px;
+            margin-bottom: 24px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px
+                        rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            color: #2563eb;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+        }
+
+        .skills {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+
+        .skill {
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 14px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        a {
+            color: #2563eb;
+        }
+
+        footer {
+            background: #0f172a;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 24px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Hello, I'm Moyan</h1>
+        <p>University Student | Computing and Technology</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#coursework">Coursework</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Welcome to my personal website.
+                I am a university student interested in
+                computer science, data processing,
+                machine learning and network communication.
+            </p>
+            <p>
+                This website was developed as part of
+                the CSI205TC Networking and Distributed
+                Computing coursework.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills and Interests</h2>
+
+            <div class="skills">
+                <div class="skill">Python</div>
+                <div class="skill">Linux</div>
+                <div class="skill">TCP / UDP</div>
+                <div class="skill">Wireshark</div>
+                <div class="skill">Hadoop</div>
+                <div class="skill">Apache Spark</div>
+                <div class="skill">Machine Learning</div>
+                <div class="skill">HTML and CSS</div>
+            </div>
+        </section>
+
+        <section id="coursework">
+            <h2>CSI205TC Coursework</h2>
+
+            <p>
+                Networking and Distributed Computing
+                introduces fundamental concepts of
+                computer networks and distributed systems.
+            </p>
+
+            <ol>
+                <li>TCP and UDP Video Streaming</li>
+                <li>GitHub Pages and Network Analysis</li>
+                <li>Python MapReduce Word Counting</li>
+                <li>Hadoop and Spark Word Counting</li>
+                <li>Machine Learning with Spark MLlib</li>
+            </ol>
+        </section>
+
+        <section id="website">
+            <h2>About This Website</h2>
+
+            <p>
+                This static website is built using HTML,
+                CSS and JavaScript and hosted on GitHub Pages.
+                It provides a practical example for studying
+                DNS, TCP, HTTPS and network latency.
+            </p>
+
+            <button onclick="showMessage()">
+                Test JavaScript
+            </button>
+
+            <p id="message" aria-live="polite"></p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                GitHub:
+                <a href="https://github.com/moyan0187">
+                    moyan0187
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Moyan | CSI205TC Coursework</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").textContent =
+                "JavaScript is working successfully!";
+        }
+    </script>
+
+</body>
+</html>
